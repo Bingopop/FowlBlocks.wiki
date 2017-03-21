@@ -4,8 +4,8 @@
 
 |<h3>Items</h3> |<h3>Blocks</h3>|<h3>Mobs</h3>|<h3>Recipes</h3>|
 |---------------|---------------|-------------|----------------|
-|![Foodstuffs](http://i.imgur.com/VuKOGKw.png) Vanilla Foodstuffs Changes|![Building Blocks](http://i.imgur.com/0KEffNa.png) Vanilla Building Block Changes|![Vanilla](http://i.imgur.com/Bd3m73C.png) Vanilla Mob Changes|Vanilla Crafting Changes
-|![Tools](http://i.imgur.com/Tmeo0qR.png) Vanilla Tools Changes|![Decoration Blocks](http://i.imgur.com/aCxVlHx.png) Vanilla Decoration Block Changes|![New Mobs](http://i.imgur.com/tCaD90t.png) New Mobs|![Smelting](http://i.imgur.com/CudNHLW.png) Vanilla Smelting Changes
-|![Combat](http://i.imgur.com/EQxdUEA.png) Vanilla Combat Item Changes|![Redstone](http://i.imgur.com/pKnVpcM.png) Vanilla Redstone Changes| |Vanilla Brewing Changes
-|![Brewing](http://i.imgur.com/jOAphac.png) Vanilla Brewing Item Changes|![Transportation](http://i.imgur.com/MhCFkXt.png) Vanilla Transportation Changes
-|![Materials](http://i.imgur.com/KViuBzi.png) Vanilla Materials Changes|![Miscellaneous](http://i.imgur.com/AgdABBH.png) Vanilla Miscellaneous Block Changes
+|![Foodstuffs](http://i.imgur.com/VuKOGKw.png) Vanilla Foodstuffs Changes<br>New Foodstuffs|![Building Blocks](http://i.imgur.com/0KEffNa.png) Vanilla Building Block Changes<br> ![New Building Block](http://i.imgur.com/D2mDqPk.png) New Building Blocks|![Vanilla](http://i.imgur.com/Bd3m73C.png) Vanilla Mob Changes<br>![New Mobs](http://i.imgur.com/tCaD90t.png) New Mobs|Vanilla Crafting Changes<br>New Crafting Recipes
+|![Tools](http://i.imgur.com/Tmeo0qR.png) Vanilla Tools Changes<br>New Tools|![Decoration Blocks](http://i.imgur.com/aCxVlHx.png) Vanilla Decoration Block Changes<br>New Decoration Blocks| |![Smelting](http://i.imgur.com/CudNHLW.png) Vanilla Smelting Changes<br>New Smelting Recipes
+|![Combat](http://i.imgur.com/EQxdUEA.png) Vanilla Combat Item Changes<br>New Combat Items|![Redstone](http://i.imgur.com/pKnVpcM.png) Vanilla Redstone Changes<br> New Redstone| |Vanilla Brewing Changes<br>New Brewing Recipes
+|![Brewing](http://i.imgur.com/jOAphac.png) Vanilla Brewing Item Changes<br>New Brewing Items|![Transportation](http://i.imgur.com/MhCFkXt.png) Vanilla Transportation Changes<br>New Transportation Blocks
+|![Materials](http://i.imgur.com/KViuBzi.png) Vanilla Materials Changes<br>New Materials|![Miscellaneous](http://i.imgur.com/AgdABBH.png) Vanilla Miscellaneous Block Changes<br>New Miscellaneous Blocks
