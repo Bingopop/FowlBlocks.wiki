@@ -1,2 +1,10 @@
-|Item|Description|Texture|Screenshot|
-|----|-----------|-------|----------|
+* [Brae Egg](https://github.com/Bingopop/FowlBlocks/wiki/Brae-Egg)
+* [Brae Feather](https://github.com/Bingopop/FowlBlocks/wiki/Brae-Feather)
+* [Braebird Egg](https://github.com/Bingopop/FowlBlocks/wiki/Braebird-Egg)
+* [Braeshell Fragments](https://github.com/Bingopop/FowlBlocks/wiki/Braeshell-Fragments)
+* [Braeshell Ingot](https://github.com/Bingopop/FowlBlocks/wiki/Braeshell-Ingot)
+* [Charred Feather](https://github.com/Bingopop/FowlBlocks/wiki/Charred-Feather)
+* [Flare Chicken Egg](https://github.com/Bingopop/FowlBlocks/wiki/Flare-Chicken-Egg)
+* [Tachylite Crystal](https://github.com/Bingopop/FowlBlocks/wiki/Tachylite-Crystal)
+* [Tachylite Powder](https://github.com/Bingopop/FowlBlocks/wiki/Tachylite-Powder)
+* [Tachylite Shard](https://github.com/Bingopop/FowlBlocks/wiki/Tachylite-Shard)
