@@ -5,6 +5,7 @@
 * [Braeshell Ingot](https://github.com/Bingopop/FowlBlocks/wiki/Braeshell-Ingot)
 * [Charred Feather](https://github.com/Bingopop/FowlBlocks/wiki/Charred-Feather)
 * [Flare Chicken Egg](https://github.com/Bingopop/FowlBlocks/wiki/Flare-Chicken-Egg)
+* [Red Wheat](https://github.com/Bingopop/FowlBlocks/wiki/Red-Wheat)
 * [Tachylite Crystal](https://github.com/Bingopop/FowlBlocks/wiki/Tachylite-Crystal)
 * [Tachylite Powder](https://github.com/Bingopop/FowlBlocks/wiki/Tachylite-Powder)
 * [Tachylite Shard](https://github.com/Bingopop/FowlBlocks/wiki/Tachylite-Shard)
