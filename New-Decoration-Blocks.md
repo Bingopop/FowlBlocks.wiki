@@ -1,2 +1,1 @@
-|Block|Description|Texture|Screenshot|
-|-----|-----------|-------|----------|
+* [Braeshell Bars](https://github.com/Bingopop/FowlBlocks/wiki/Braeshell-Bars)
