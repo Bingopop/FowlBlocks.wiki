@@ -1,7 +1,8 @@
-<h1>Code</h1>
-<h1>Issues</h1>
-<h1>Pull Requests</h1>
-<h1>Wiki</h1>
-<h1>Pulse</h1>
-<h1>Graphs</h1>
-<h1>Settings</h1>
+# [Code](https://github.com/Bingopop/FowlBlocks)
+# [Issues](https://github.com/Bingopop/FowlBlocks/issues)
+# [Pull Requests](https://github.com/Bingopop/FowlBlocks/pulls)
+# [Projects](https://github.com/Bingopop/FowlBlocks/projects)
+# [Wiki](https://github.com/Bingopop/FowlBlocks/wiki)
+# [Pulse](https://github.com/Bingopop/FowlBlocks/pulse)
+# [Graphs](https://github.com/Bingopop/FowlBlocks/graphs)
+# [Settings](https://github.com/Bingopop/FowlBlocks/settings)
