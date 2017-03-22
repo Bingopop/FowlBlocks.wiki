@@ -1,4 +1,3 @@
-# FowlBlocks Mod  <br>
 ![](http://i.imgur.com/0aMOXfF.png)
 
 ***
