@@ -1,2 +1,2 @@
-|Component|Change|
-|---------|------|
+|Component/Block|Change|
+|---------------|------|
