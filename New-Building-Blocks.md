@@ -5,6 +5,8 @@
 * [Flare Chicken Egg Block](https://github.com/Bingopop/FowlBlocks/wiki/Flare-Chicken-Egg-Block)
 * [Redstone Chicken Egg Block](https://github.com/Bingopop/FowlBlocks/wiki/Redstone-Chicken-Egg-Block)
 
+<hr>
+
 <h3>Other Building Blocks</h3>
 
 * [Affliction Glass](https://github.com/Bingopop/FowlBlocks/wiki/Affliction-Glass)
