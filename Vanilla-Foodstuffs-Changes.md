@@ -1,4 +1,4 @@
-<b>FowlBlocks</b> makes changes to a few food items from vanilla [<b>Minecraft</b>](http://minecraft.gamepedia.com/Minecraft). These changes do not subtract from the functionality of the original items, nor do they change the properties of the items.
+<b>[FowlBlocks](https://github.com/Bingopop/FowlBlocks/wiki/FowlBlocks)</b> makes changes to a few food items from vanilla [<b>Minecraft</b>](http://minecraft.gamepedia.com/Minecraft). These changes do not subtract from the functionality of the original items, nor do they change the properties of the items.
 
 |Item|Icon| Changes|
 |----|----|-------|
