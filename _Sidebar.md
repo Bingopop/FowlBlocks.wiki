@@ -1,3 +1,12 @@
+## [Items](https://github.com/Bingopop/FowlBlocks/wiki/Items)
+## [Blocks](https://github.com/Bingopop/FowlBlocks/wiki/Blocks)
+## [Mobs](https://github.com/Bingopop/FowlBlocks/wiki/Mobs)
+## [Recipes](https://github.com/Bingopop/FowlBlocks/wiki/Recipes)
+## [Miscellaneous](https://github.com/Bingopop/FowlBlocks/wiki/Miscellaneous) 
+
+<hr>
+
+
 ## [Code](https://github.com/Bingopop/FowlBlocks)
 ## [Issues](https://github.com/Bingopop/FowlBlocks/issues)
 ## [Pull Requests](https://github.com/Bingopop/FowlBlocks/pulls)
