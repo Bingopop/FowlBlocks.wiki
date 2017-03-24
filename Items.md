@@ -1,1 +1,53 @@
-<h1></h1>
+<h2>All Vanilla Item Changes</h2>
+
+<h3>Foodstuff</h3>
+
+|Item|Icon| Changes|
+|----|----|-------|
+|[Egg](http://minecraft.gamepedia.com/Egg)|![](http://i.imgur.com/ReNR1Wu.png) |<li>Renamed to [Chicken Egg](https://github.com/Bingopop/FowlBlocks/wiki/Chicken-Egg)<br><li>Used as a crafting ingredient for [Chicken Egg Block](https://github.com/Bingopop/FowlBlocks/wiki/Chicken-Egg-Block)|
+|[Seeds](http://minecraft.gamepedia.com/Seeds)|![](http://i.imgur.com/ajWBBaf.png) |<li>Used as a crafting ingredient for [Seeded Redstone Dust](https://github.com/Bingopop/FowlBlocks/wiki/Seeded-Redstone-Dust)|
+
+<h3>Tools</h3>
+
+|Item|Icon| Changes|
+|----|----|-------|
+
+<h3>Combat Items</h3>
+
+|Item|Icon| Changes|
+|----|----|-------|
+|Arrow| | <li>Catches on fire when striking an entity wearing Braeshell Armor|
+
+<h3>Brewing Items</h3>
+
+|Item|Icon| Changes|
+|----|----|-------|
+|Glowstone Dust| | <li>Used as a brewing ingredient for Potion of Bleeding II<li>Used as a brewing ingredient for Potion of Capacitance II|
+|Gunpowder| | <li>Used as a brewing ingredient for Splash Potion of Bleeding<li>Used as a brewing ingredient for Splash Potion of Capacitance|
+|Netherwart| | <li>Used as a brewing ingredient for Potion of Bleeding<li>Used as a brewing ingredient for Potion of Capacitance|
+|Redstone Dust<br>(brewing)| |<li>Used as a brewing ingredient for Potion of Bleeding (extended)<li>Used as a brewing ingredient for Potion of Capacitance (extended)<hr><li><i>See Materials for more changes</i>|
+|Water Bottle| | <li>Used as a brewing ingredient for Potion of Bleeding<li>Used as a brewing ingredient for Potion of Capacitance|
+
+<h3>Materials</h3>
+
+|Item|Icon| Changes|
+|----|----|-------|
+|Flint| |<li>No longer has a chance to drop from gravel if a Braeshell Shovel is used to break the gravel block|
+|Redstone Dust<br>(materials)| |<li>Used as a crafting ingredient for Redstone Chicken Egg<li>Used as a crafting ingredient for Seeded Redstone Dust <hr><i>See brewing items for more changes</i>|
+|Stick| |<li>Used as a crafting ingredient for Brae-fletched arrows<li>Used as a crafting ingredient for Tachylite Arrows|
+
+
+
+<hr>
+
+<h2>All New Items</h2>
+
+<h3>Foodstuff</h3>
+
+<h3>Tools</h3>
+
+<h3>Combat Items</h3>
+
+<h3>Brewing Itsm</h3>
+
+<h3>Materials</h3>
