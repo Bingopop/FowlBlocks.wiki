@@ -2,5 +2,5 @@
 
 |Item|Icon| Changes|
 |----|----|-------|
-|[Egg](http://minecraft.gamepedia.com/Egg)|![](http://i.imgur.com/ReNR1Wu.png) |<li>Renamed to [Chicken Egg](https://github.com/Bingopop/FowlBlocks/wiki/Chicken-Egg)<br><li>Used as a crafting ingredient for [Chicken Egg Block](https://github.com/Bingopop/FowlBlocks/wiki/Chicken-Egg-Block)|
+|[Egg](http://minecraft.gamepedia.com/Egg)|![](http://i.imgur.com/ReNR1Wu.png) |<li>Renamed to [Chicken Egg](https://github.com/Bingopop/FowlBlocks/wiki/Chicken-Egg)<br><li>Used as a crafting ingredient for [Chicken Egg Block](https://github.com/Bingopop/FowlBlocks/wiki/Chicken-Egg-Block)<br><li>Used as a crafting ingredient for [Flare Chicken Egg](https://github.com/Bingopop/FowlBlocks/wiki/Flare-Chicken-Egg)<br><li>Used as a crafting ingredient for [Redstone Chicken Egg](https://github.com/Bingopop/FowlBlocks/wiki/Redstone-Chicken-Egg)|
 |[Seeds](http://minecraft.gamepedia.com/Seeds)|![](http://i.imgur.com/ajWBBaf.png) |<li>Used as a crafting ingredient for [Seeded Redstone Dust](https://github.com/Bingopop/FowlBlocks/wiki/Seeded-Redstone-Dust)|
