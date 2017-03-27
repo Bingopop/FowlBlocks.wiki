@@ -25,6 +25,7 @@
 |Glowstone Dust|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/glowstone_dust_inv.png)| <li>Used as a brewing ingredient for Potion of Bleeding II<li>Used as a brewing ingredient for Potion of Capacitance II|
 |Gunpowder|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/gunpowder_inv.png)| <li>Used as a brewing ingredient for Splash Potion of Bleeding<li>Used as a brewing ingredient for Splash Potion of Capacitance|
 |Netherwart|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/netherwart_inv.png)| <li>Used as a brewing ingredient for Potion of Bleeding<li>Used as a brewing ingredient for Potion of Capacitance|
+|Potions| |<li>Used as a brewing ingredient for Potion Eggs|
 |Redstone Dust<br>(brewing)|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/redstone_dust_inv.png)|<li>Used as a brewing ingredient for Potion of Bleeding (extended)<li>Used as a brewing ingredient for Potion of Capacitance (extended)<hr><li><i>See Materials for more changes</i>|
 |Water Bottle|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/water_bottle_inv.png)| <li>Used as a brewing ingredient for Potion of Bleeding<li>Used as a brewing ingredient for Potion of Capacitance|
 
@@ -32,7 +33,7 @@
 
 |Item|Icon| Changes|
 |----|----|-------|
-|Flint| |<li>No longer has a chance to drop from gravel if a Braeshell Shovel is used to break the gravel block|
+|Flint| |<li>No longer has a chance to drop from gravel if a Braeshell Shovel is used to break the gravel block<li>Used as a crafting ingredient for Brae-fletched Arrows|
 |Iron Ingot|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/iron_ingot_inv.png)|<li>Now can be obtained from smelting a Tachylite Block|
 |Iron Nugget|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/iron_nugget_inv.png)|<li>Now can be obtained from smelting a Tachylite Shard|
 |Redstone Dust<br>(materials)|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/redstone_dust_inv.png)|<li>Used as a crafting ingredient for Redstone Chicken Egg<li>Used as a crafting ingredient for Seeded Redstone Dust <hr><i>See brewing items for more changes</i>|
