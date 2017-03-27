@@ -1,24 +1,24 @@
-<h2>All Vanilla Item Changes</h2>
+<h1>All Vanilla Item Changes</h1>
 
-<h3>Foodstuff</h3>
+<h2>Foodstuff</h2>
 
 |Item|Icon| Changes|
 |----|----|-------|
 |[Egg](http://minecraft.gamepedia.com/Egg)|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/chicken_egg_inv.png) |<li>Renamed to [Chicken Egg](https://github.com/Bingopop/FowlBlocks/wiki/Chicken-Egg)<br><li>Used as a crafting ingredient for [Chicken Egg Block](https://github.com/Bingopop/FowlBlocks/wiki/Chicken-Egg-Block)|
 |[Seeds](http://minecraft.gamepedia.com/Seeds)|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/seeds_inv.png) |<li>Used as a crafting ingredient for [Seeded Redstone Dust](https://github.com/Bingopop/FowlBlocks/wiki/Seeded-Redstone-Dust)|
 
-<h3>Tools</h3>
+<h2>Tools</h2>
 
 |Item|Icon| Changes|
 |----|----|-------|
 
-<h3>Combat Items</h3>
+<h2>Combat Items</h2>
 
 |Item|Icon| Changes|
 |----|----|-------|
 |Arrow| | <li>Catches on fire when striking an entity wearing Braeshell Armor|
 
-<h3>Brewing Items</h3>
+<h2>Brewing Items</h2>
 
 |Item|Icon| Changes|
 |----|----|-------|
@@ -28,7 +28,7 @@
 |Redstone Dust<br>(brewing)| |<li>Used as a brewing ingredient for Potion of Bleeding (extended)<li>Used as a brewing ingredient for Potion of Capacitance (extended)<hr><li><i>See Materials for more changes</i>|
 |Water Bottle| | <li>Used as a brewing ingredient for Potion of Bleeding<li>Used as a brewing ingredient for Potion of Capacitance|
 
-<h3>Materials</h3>
+<h2>Materials</h2>
 
 |Item|Icon| Changes|
 |----|----|-------|
@@ -40,16 +40,16 @@
 <hr>
 <hr>
 
-<h2>All New Items</h2>
+<h1>All New Items</h1>
 
-<h3>Foodstuff</h3>
+<h2>Foodstuff</h2>
 
 |Name|Icon|Source(s)|Notes|
 |----|----|-----|-----|
 |Red Bread|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/red_bread_inv.png) | | |
 |Red Wheat|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/red_wheat_inv.png)| | | 
 
-<h3>Tools</h3>
+<h2>Tools</h2>
 
 |Name|Icon|Source(s)|Notes|
 |----|----|-----|-----|
@@ -58,7 +58,7 @@
 |Braeshell Pickaxe|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/braeshell_pickaxe_inv.png)| | |
 |Braeshell Shovel|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/braeshell_shovel_inv.png)| | |
 
-<h3>Combat Items</h3>
+<h2>Combat Items</h2>
 
 |Name|Icon|Source(s)|Notes|
 |----|----|-----|-----|
@@ -66,7 +66,7 @@
 |Braeshell Sword |![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/braeshell_sword_inv.png)| | |
 |Tachylite Arrows| | | |
 
-<h3>Brewing Item</h3>
+<h2>Brewing Item</h2>
 
 |Name|Icon|Source(s)|Notes|
 |----|----|-----|-----|
@@ -75,7 +75,7 @@
 |Potion of Capacitance| | | |
 |Tachylite Crystal|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/tachylite_crystal_inv.png)| | |
 
-<h3>Materials</h3>
+<h2>Materials</h2>
 
 |Name|Icon|Source(s)|Notes|
 |----|----|---------|-----|
