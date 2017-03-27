@@ -85,7 +85,7 @@
 |Charred Feather| | | |
 |Seeded Redstone| | | |
 |Tachylite Powder| | | |
-|Tachylite Shard| | | |
+|Tachylite Shard|| | |
 |<b>Eggs</b>|<hr>|<hr>|<hr>|
 |Braebird Egg|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/braebird_egg_inv.png)| | |
 |Brae Egg|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/brae_egg_inv.png)| | |
