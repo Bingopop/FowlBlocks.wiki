@@ -87,9 +87,9 @@
 |Tachylite Powder| | | |
 |Tachylite Shard| | | |
 |<b>Eggs</b>|<hr>|<hr>|<hr>|
-|Braebird Egg| | | |
-|Brae Egg| | | |
-|Charged Prolate (_Materials_)| | | |
-|Flare Chicken Egg| | | |
-|Redstone Chicken Egg| | | |
+|Braebird Egg|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/braebird_egg_inv.png)| | |
+|Brae Egg|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/brae_egg_inv.png)| | |
+|Charged Prolate (_Materials_)|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/charged_prolate_inv.png)| | |
+|Flare Chicken Egg|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/flare_chicken_egg_inv.png)| | |
+|Redstone Chicken Egg|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/redstone_chicken_egg_inv.png)| | |
 
