@@ -72,7 +72,7 @@
 |----|----|-----|-----|
 |Charged Prolate (_Brewing_)|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/charged_prolate_inv.png)| | |
 |Potion of Bleeding|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/potion_of_bleeding_inv.png)| | |
-|Potion of Capacitance| | | |
+|Potion of Capacitance|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/potion_of_capacitance_inv.png)| | |
 |Tachylite Crystal|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/tachylite_crystal_inv.png)| | |
 
 <h2>Materials</h2>
