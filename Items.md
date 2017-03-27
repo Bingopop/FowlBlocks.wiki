@@ -46,46 +46,46 @@
 
 |Name|Icon|Source(s)|Notes|
 |----|----|-----|-----|
-|Red Bread| | | |
-|Red Wheat| | | | 
+|Red Bread|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/red_bread_inv.png) | | |
+|Red Wheat|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/red_wheat_inv.png)| | | 
 
 <h3>Tools</h3>
 
 |Name|Icon|Source(s)|Notes|
 |----|----|-----|-----|
-|Braeshell Axe| | | |
-|Braeshell Hoe| | | |
-|Braeshell Pickaxe| | | |
-|Braeshell Shovel| | | |
+|Braeshell Axe|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/braeshell_axe_inv.png)| | |
+|Braeshell Hoe|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/braeshell_hoe_inv.png)| | |
+|Braeshell Pickaxe|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/braeshell_pickaxe_inv.png)| | |
+|Braeshell Shovel|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/braeshell_shovel_inv.png)| | |
 
 <h3>Combat Items</h3>
 
 |Name|Icon|Source(s)|Notes|
 |----|----|-----|-----|
 |Brae-fletched Arrows| | | |
-|Braeshell Sword | | | |
+|Braeshell Sword |![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/braeshell_sword_inv.png)| | |
 |Tachylite Arrows| | | |
 
 <h3>Brewing Item</h3>
 
 |Name|Icon|Source(s)|Notes|
 |----|----|-----|-----|
-|Charged Prolate (_Brewing_)| | | |
-|Potion of Bleeding| | | |
+|Charged Prolate (_Brewing_)|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/charged_prolate_inv.png)| | |
+|Potion of Bleeding|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/potion_of_bleeding_inv.png)| | |
 |Potion of Capacitance| | | |
-|Tachylite Crystal| | | |
+|Tachylite Crystal|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/tachylite_crystal_inv.png)| | |
 
 <h3>Materials</h3>
 
 |Name|Icon|Source(s)|Notes|
 |----|----|---------|-----|
-|Braebird Feather| | | |
-|Braeshell Fragments| | | |
-|Braeshell Ingot| | | |
-|Charred Feather| | | |
-|Seeded Redstone| | | |
-|Tachylite Powder| | | |
-|Tachylite Shard|| | |
+|Braebird Feather|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/braebird_feather_inv.png)| | |
+|Braeshell Fragments|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/braeshell_fragments_inv.png)| | |
+|Braeshell Ingot|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/braeshell_ingot_inv.png)| | |
+|Charred Feather|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/charred_feather_inv.png)| | |
+|Seeded Redstone|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/seeded_redstone_dust_inv.png)| | |
+|Tachylite Powder|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/tachylite_powder_inv.png)| | |
+|Tachylite Shard|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/tachylite_shard_inv.png)| | |
 |<b>Eggs</b>|<hr>|<hr>|<hr>|
 |Braebird Egg|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/braebird_egg_inv.png)| | |
 |Brae Egg|![](https://raw.githubusercontent.com/Bingopop/FowlBlocks/master/wiki_resources/inventory_sprites/brae_egg_inv.png)| | |
