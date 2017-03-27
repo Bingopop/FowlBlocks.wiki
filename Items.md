@@ -37,32 +37,59 @@
 |Stick| |<li>Used as a crafting ingredient for Brae-fletched arrows<li>Used as a crafting ingredient for Tachylite Arrows|
 
 
-
+<hr>
 <hr>
 
 <h2>All New Items</h2>
 
 <h3>Foodstuff</h3>
 
-|Name|Icon|Notes|
-|----|----|-----|
+|Name|Icon|Source(s)|Notes|
+|----|----|-----|-----|
+|Red Bread| | | |
+|Red Wheat| | | | 
 
 <h3>Tools</h3>
 
-|Name|Icon|Notes|
-|----|----|-----|
+|Name|Icon|Source(s)|Notes|
+|----|----|-----|-----|
+|Braeshell Axe| | | |
+|Braeshell Hoe| | | |
+|Braeshell Pickaxe| | | |
+|Braeshell Shovel| | | |
 
 <h3>Combat Items</h3>
 
-|Name|Icon|Notes|
-|----|----|-----|
+|Name|Icon|Source(s)|Notes|
+|----|----|-----|-----|
+|Brae-fletched Arrows| | | |
+|Braeshell Sword | | | |
+|Tachylite Arrows| | | |
 
 <h3>Brewing Item</h3>
 
-|Name|Icon|Notes|
-|----|----|-----|
+|Name|Icon|Source(s)|Notes|
+|----|----|-----|-----|
+|Charged Prolate (_Brewing_)| | | |
+|Potion of Bleeding| | | |
+|Potion of Capacitance| | | |
+|Tachylite Crystal| | | |
 
 <h3>Materials</h3>
 
-|Name|Icon|Notes|
-|----|----|-----|
+|Name|Icon|Source(s)|Notes|
+|----|----|---------|-----|
+|Braebird Feather| | | |
+|Braeshell Fragments| | | |
+|Braeshell Ingot| | | |
+|Charred Feather| | | |
+|Seeded Redstone| | | |
+|Tachylite Powder| | | |
+|Tachylite Shard| | | |
+|<b>Eggs</b>|<hr>|<hr>|<hr>|
+|Braebird Egg| | | |
+|Brae Egg| | | |
+|Charged Prolate (_Materials_)| | | |
+|Flare Chicken Egg| | | |
+|Redstone Chicken Egg| | | |
+
