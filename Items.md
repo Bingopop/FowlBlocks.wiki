@@ -44,10 +44,25 @@
 
 <h3>Foodstuff</h3>
 
+|Name|Icon|Notes|
+|----|----|-----|
+
 <h3>Tools</h3>
+
+|Name|Icon|Notes|
+|----|----|-----|
 
 <h3>Combat Items</h3>
 
-<h3>Brewing Itsm</h3>
+|Name|Icon|Notes|
+|----|----|-----|
+
+<h3>Brewing Item</h3>
+
+|Name|Icon|Notes|
+|----|----|-----|
 
 <h3>Materials</h3>
+
+|Name|Icon|Notes|
+|----|----|-----|
